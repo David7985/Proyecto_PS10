@@ -97,7 +97,7 @@ class AplicacionConPestanas(ctk.CTk):
         for _, row in self.df_csv.iterrows():
             nombre = str(row['nombre'])
             cantidad = str(row['cantidad'])
-            unidad = str(row['unidad'])
+            unidad = str(row['unid'])
             ingrediente = Ingrediente(nombre=nombre, unidad=unidad, cantidad=cantidad)
             self.stock.agregar_ingrediente(ingrediente)
         CTkMessagebox(title="Éxito", message="CSV agregado al stock correctamente.", icon="check")
